@@ -200,7 +200,7 @@ Next.js 15 (App Router, TypeScript) ── one repo, deployable to Vercel
 ## 9. Tools used
 
 - **Claude Code** (Anthropic, Claude Opus model) as a pair-programmer for code, analysis scripts and slide drafting. I reviewed the outputs and verified the numbers against the independent Python checks above.
-- **Next.js 15, React 19, TypeScript, Recharts 3, node-postgres, SheetJS (xlsx)**: open-source, used as libraries; no templates.
+- **Next.js 15.5.29, React 19.1.10, TypeScript, Recharts 3, node-postgres, SheetJS 0.20.3** (from the official SheetJS CDN, because the npm 0.18.5 build has known advisories): open-source, used as libraries; no templates.
 - **Google Gemini API** (free tier, AI Studio key) for the copilot.
 - **Vercel** (Hobby) and **Neon/Supabase** (free) for deployment and persistence.
 - **Python + openpyxl** for the independent metric verification and the strategy model (`analysis/`). Run with `python analysis/metrics.py data/source/CampusFest_Attendee_Growth.xlsx analysis`.
@@ -215,3 +215,4 @@ Next.js 15 (App Router, TypeScript) ── one repo, deployable to Vercel
 - **Gemini free-tier quota:** 20 generate requests/day **per model** on a free key. The agent spreads load across several models, but heavy testing can exhaust them; the bot then says so explicitly, and dashboards keep working. Enable billing for a review period. LLM answers can still be wrong. The evidence trace and the `calculate` tool are there to make errors visible.
 - The Bengaluru audience sizes rely on stated assumptions (students per college, catchment share), not a census of enrolment.
 - Imports replace whole tables (no row-level merge); a CSV must be named after its table.
+- `npm audit` still reports a build-time PostCSS advisory bundled inside Next 15; the fix needs a major upgrade to Next 16. The runtime CVE that Vercel blocks (CVE-2025-66478) is patched in 15.5.29.
