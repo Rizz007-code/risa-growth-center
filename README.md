@@ -5,7 +5,7 @@
 | Deliverable | Where |
 |---|---|
 | 3-slide strategy (PDF) | [`docs/Rishant_Pandey_RISA_Growth_Strategy.pdf`](docs/Rishant_Pandey_RISA_Growth_Strategy.pdf) (HTML source: `docs/slides.html`) |
-| Working product | Live demo: **`<add Vercel URL after deploy>`** · local setup below |
+| Working product | **Live demo: https://risa-growth-center-seven.vercel.app** (Vercel + Neon Postgres + Gemini) · local setup below |
 | README (research, assumptions, calculations, framework, setup, tools, limitations) | this file |
 
 **In one line:** CampusFest 2025 hit 93% of its visitor goal while spending 55% of its budget on the two channels with the worst cost per visitor. The plan moves that money into group and peer channels and fixes show-up, for **3,300 verified visitors on the same ₹3.0L (+60%)**. The Growth Center runs that plan: it measures the funnel as of any date, diagnoses bottlenecks, labels campaigns SCALE/FIX/CUT, simulates budget moves, manages tasks, and embeds a Gemini copilot that answers from live data through 13 tools and turns insights into tasks after the user confirms.
